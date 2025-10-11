@@ -1,0 +1,62 @@
+.nav {
+  display: grid;
+  grid-template-rows: 1fr 2fr;
+  background-color: whitesmoke;
+
+  .logo {
+    img {
+      width: 100%;
+      border-radius: 50px 15px;
+    }
+  }
+
+  nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 10px;
+    margin-bottom: 10vh;
+
+    a {
+      width: 100%;
+      padding: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      color: inherit;
+      gap: 10px;
+
+      img {
+        width: 50px;
+      }
+
+      span.label {
+        display: none;
+      }
+
+      &:hover {
+        scale: 1.2;
+        transition: 0.2s;
+      }
+
+      &.activeLink {
+        font-weight: 900;
+        scale: 1.15;
+        background-color: lightgray;
+        border-radius: 10px;
+      }
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .nav nav {
+    align-items: flex-start;
+
+    a span.label {
+      display: inline;
+    }
+  }
+}
