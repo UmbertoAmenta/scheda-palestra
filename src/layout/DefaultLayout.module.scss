@@ -1,0 +1,15 @@
+.defaultLayout {
+  width: 100vw;
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 6fr;
+
+  > * {
+    padding: 10px;
+  }
+
+  main {
+    padding: 10px;
+    overflow-y: scroll;
+  }
+}

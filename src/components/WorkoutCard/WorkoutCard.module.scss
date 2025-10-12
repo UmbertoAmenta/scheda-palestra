@@ -1,0 +1,36 @@
+.card {
+  background-color: whitesmoke;
+  // cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+
+  border-radius: 5px;
+  padding: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+    background-color: lightgrey;
+  }
+
+  .name {
+    font-size: 15px;
+    margin-bottom: 5px;
+    font-weight: 600;
+  }
+  > div {
+    font-size: 13px;
+    padding-left: 5px;
+
+    &:nth-of-type(even) {
+      padding-left: 20px;
+    }
+  }
+  @media (min-width: 768px) {
+    div {
+      font-size: 13px;
+    }
+  }
+}

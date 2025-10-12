@@ -53,10 +53,12 @@
 
 @media (min-width: 768px) {
   .nav nav {
-    align-items: flex-start;
+    a {
+      justify-content: flex-start;
 
-    a span.label {
-      display: inline;
+      span.label {
+        display: inline;
+      }
     }
   }
 }
